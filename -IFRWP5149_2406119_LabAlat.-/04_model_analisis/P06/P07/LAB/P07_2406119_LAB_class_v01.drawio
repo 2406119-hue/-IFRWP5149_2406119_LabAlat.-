@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="1sRZMa0pQlk0aI7KK-Im" name="Page-1">
-        <mxGraphModel dx="822" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="2610" dy="787" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -25,20 +25,20 @@
                 <mxCell id="5OcSfDL7T2IikdhTy4fp-7" parent="5OcSfDL7T2IikdhTy4fp-6" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
                     <mxGeometry height="25" width="10" x="65" y="135" as="geometry"/>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;" value="1. memilih peralatan yang akan&lt;br&gt;dipinjam">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;endFill=0;" value="1. memilih peralatan yang akan&lt;br&gt;dipinjam">
                     <mxGeometry relative="1" x="-0.85" y="5" as="geometry">
                         <mxPoint as="offset"/>
                         <mxPoint x="310" y="255" as="sourcePoint"/>
                         <mxPoint x="485" y="255" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" value="2. periksaKetersediaan()">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endFill=0;" value="2. periksaKetersediaan()">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="495" y="315" as="sourcePoint"/>
                         <mxPoint x="845" y="315" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;" value="3. mengisi tanggal pinjam, tanggal&lt;br&gt;rencana&lt;br&gt;kembali, dan keperluan&lt;br&gt;peminjaman">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;endFill=0;" value="3. mengisi tanggal pinjam, tanggal&lt;br&gt;rencana&lt;br&gt;kembali, dan keperluan&lt;br&gt;peminjaman">
                     <mxGeometry relative="1" x="-1" y="5" as="geometry">
                         <mxPoint as="offset"/>
                         <mxPoint x="310" y="385" as="sourcePoint"/>
@@ -55,14 +55,14 @@
                         <mxPoint x="495" y="465" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;" value="5. menampilkan ringkasan&lt;br&gt;pengajuan">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;endFill=0;dashed=1;" value="5. menampilkan ringkasan&lt;br&gt;pengajuan">
                     <mxGeometry relative="1" x="0.85" y="-5" as="geometry">
                         <mxPoint as="offset"/>
                         <mxPoint x="485" y="515" as="sourcePoint"/>
                         <mxPoint x="310" y="515" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;" value="6. mengirim pengajuan">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;endFill=0;" value="6. mengirim pengajuan">
                     <mxGeometry relative="1" x="-0.85" y="5" as="geometry">
                         <mxPoint as="offset"/>
                         <mxPoint x="310" y="575" as="sourcePoint"/>
@@ -76,13 +76,21 @@
                         <mxPoint x="665" y="645" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="5OcSfDL7T2IikdhTy4fp-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;" value="8. menampilkan nomor pengajuan">
+                <mxCell id="5OcSfDL7T2IikdhTy4fp-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;align=left;spacingLeft=5;dashed=1;endFill=0;" value="8. menampilkan nomor pengajuan">
                     <mxGeometry relative="1" x="1" y="-10" as="geometry">
                         <mxPoint as="offset"/>
                         <mxPoint x="485" y="700" as="sourcePoint"/>
                         <mxPoint x="310" y="700" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="fCp79zh9ztajaSfdUEsf" name="Page-2">
+        <mxGraphModel dx="1018" dy="307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="lZyVKTjJXnKj-vkH-Oue-0"/>
+                <mxCell id="lZyVKTjJXnKj-vkH-Oue-1" parent="lZyVKTjJXnKj-vkH-Oue-0"/>
             </root>
         </mxGraphModel>
     </diagram>
